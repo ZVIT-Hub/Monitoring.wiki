@@ -116,7 +116,8 @@ EnvironmentFile=/etc/postgres_exporter/postgres_exporter.env
 ExecStart=/usr/local/bin/postgres_exporter \
     --config.file=/etc/postgres_exporter/postgres_exporter.yml \
     --web.listen-address=:9187 \
-    --web.telemetry-path=/metrics
+    --web.telemetry-path=/metrics \
+    --collector.stat_statements
 
 Restart=on-failure
 RestartSec=5s
