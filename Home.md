@@ -5,5 +5,7 @@
 
 ## 🛠️ 1. Prometheus + Grafana 
 * [[Preparation]]
-* [[Node Exporter]]
-* [[Postgres Exporter]]
+* [[Node Exporter installation and config]]
+* [[Postgres Exporter installation and config]]
+* [[Prometheus installation and config]]
+* [[Grafana installation and config]]
