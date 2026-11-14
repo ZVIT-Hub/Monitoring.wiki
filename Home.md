@@ -9,3 +9,4 @@
 * [[Postgres Exporter]]
 * [[Prometheus installation and config]]
 * [[Grafana installation and config]]
+* [[Working with Dashboard]]
